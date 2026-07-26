@@ -1,0 +1,37 @@
+
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 18
+VisualStudioVersion = 18.0.00000.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Core", "src\Core\Core.csproj", "{F7A3F02A-8317-4E5A-9234-7C92661B97BA}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "UiTests", "src\UiTests\UiTests.csproj", "{E15E35B4-A74E-4C6D-BD42-6F1F4E85DFC7}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ApiTests", "src\ApiTests\ApiTests.csproj", "{A642B0F7-E4A4-4EBE-B2F9-F66D1B9516D1}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{F7A3F02A-8317-4E5A-9234-7C92661B97BA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F7A3F02A-8317-4E5A-9234-7C92661B97BA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F7A3F02A-8317-4E5A-9234-7C92661B97BA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F7A3F02A-8317-4E5A-9234-7C92661B97BA}.Release|Any CPU.Build.0 = Release|Any CPU
+		{E15E35B4-A74E-4C6D-BD42-6F1F4E85DFC7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E15E35B4-A74E-4C6D-BD42-6F1F4E85DFC7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E15E35B4-A74E-4C6D-BD42-6F1F4E85DFC7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E15E35B4-A74E-4C6D-BD42-6F1F4E85DFC7}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A642B0F7-E4A4-4EBE-B2F9-F66D1B9516D1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A642B0F7-E4A4-4EBE-B2F9-F66D1B9516D1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A642B0F7-E4A4-4EBE-B2F9-F66D1B9516D1}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A642B0F7-E4A4-4EBE-B2F9-F66D1B9516D1}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {6D9D0A75-7558-44D9-9AB3-B24D4FFCC062}
+	EndGlobalSection
+EndGlobal
